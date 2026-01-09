@@ -1,2 +1,12 @@
 # TaskTracker
-A simple Task Tracker application built using React.js and Hooks. Users can add tasks, view them, and mark tasks as completed with persistence using localStorage
+A simple Task Tracker web application built using HTML, CSS, and JavaScript.
+
+## Features
+- Add a task
+- View all tasks
+- Mark tasks as completed
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
